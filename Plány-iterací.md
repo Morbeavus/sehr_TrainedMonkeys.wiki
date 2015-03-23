@@ -1,10 +1,9 @@
-# Plán druhé iterace
+# Plán třetí iterace
 
-o	Napsat obecný program pro konverzi archetypů na soubory formátu JSON. Program bude pracovat s již existujícími knihovnami, které převod zajišťují.
+o	Sepsání návrhu testování _[Markét, Martin]_
 
-o	Z větší části zpracovat finální úpravu JSON zpráv do podoby, kterou bude možno využít pro vytvoření indexů v databázi ElasticSearch (tzn. vybrání důležitého textu a doplnění o příkazy).
+o	Vytvoření testovacích dat pro klienta databáze _[Mára]_
 
-o	Začít s vytvářením testovacích dat pro výše uvedený program.
+o	Dokončení programu pro konverzi archetypů _[Markét, Martin]_
 
-
-o	Vytvořit program, který zajistí komunikaci s databází, tedy dotazování a připravení databáze na ukládání nových dat. Bude pracovat s poskytnutým JSON souborem a zajistí vytvoření indexů a jejich mapping v databázi.
+o	Mít z větší části zpracovaný klient pro komunikaci s databází _[Mára, Adam]_
